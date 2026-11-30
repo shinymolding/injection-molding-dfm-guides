@@ -1,4 +1,4 @@
-date: 2026-12-02
+date: 2026-11-30
 description: Three causes of sink marks at screw bosses, and the simple measurement that separates a cooling problem from a packing problem before anyone touches the tool.
 
 # Sink Marks at Bosses: Three Causes and the Measurement That Separates Them

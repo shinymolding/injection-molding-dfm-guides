@@ -1,9 +1,8 @@
-name: Publish backlink articles to GitHub Pages
+name: Publish queued guides to GitHub Pages
 
 on:
   schedule:
-    # 09:00 UTC daily = 17:00 China Standard Time
-    - cron: '0 9 * * *'
+    - cron: '0 1 * * 1-5'
   workflow_dispatch:
   push:
     paths:
@@ -12,7 +11,7 @@ on:
       - '.github/workflows/publish.yml'
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -25,11 +24,38 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Promote next queued guide (scheduled or manual run only)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if compgen -G "_queue/*.md" > /dev/null; then
+            next=$(ls _queue/*.md | sort | head -1)
+            name=$(basename "$next")
+            git fetch origin main
+            git checkout -B main origin/main
+            git mv "$next" "posts/$name"
+            today=$(TZ=Asia/Shanghai date +%F)
+            sed -i "s/^date: .*/date: $today/" "posts/$name"
+            git add "posts/$name"
+            git commit -m "Publish $name from queue"
+            git push origin main
+            echo "Published \`$name\` on $today" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Queue empty - nothing published today." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Build static site from posts
+
+      - name: Build static site
         run: node scripts/build-site.js
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

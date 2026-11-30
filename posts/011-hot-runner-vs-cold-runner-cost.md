@@ -1,4 +1,4 @@
-date: 2026-12-01
+date: 2026-11-30
 description: When a hot runner pays for itself, what the runner system does to part cost and colour changes, and the four situations where a cold runner is still the right answer.
 
 # Hot Runner or Cold Runner: When the Runner System Decides Part Cost

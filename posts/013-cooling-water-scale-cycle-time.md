@@ -1,4 +1,4 @@
-date: 2026-12-03
+date: 2026-12-01
 description: How scale, biofilm and unstable flow quietly stretch cycle time, and the measurements that show whether your cooling water is the cause.
 
 # Mould Cooling Water Quality and Cycle Time: The Hidden Thief

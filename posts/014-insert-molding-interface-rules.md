@@ -1,4 +1,4 @@
-date: 2026-12-04
+date: 2026-12-02
 description: Design rules for insert moulding, covering metal insert preparation, wall thickness around inserts, thermal mismatch and the failures that appear after thermal cycling.
 
 # Insert Moulding: Design Rules for the Metal-to-Plastic Interface

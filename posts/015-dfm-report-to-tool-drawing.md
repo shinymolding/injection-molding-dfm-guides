@@ -1,4 +1,4 @@
-date: 2026-12-05
+date: 2026-12-03
 description: Why DFM recommendations disappear between the review and the tool drawing, and a traceable format that keeps every accepted recommendation attached to a drawing feature.
 
 # From DFM Report to Tool Drawing: Closing the Gap Between Review and Steel

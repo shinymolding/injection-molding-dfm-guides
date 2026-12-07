@@ -1,4 +1,4 @@
-date: 2026-12-05
+date: 2026-12-07
 description: Where air actually gets trapped, why venting at the parting line alone is not enough, and how to design the escape path before the first short shot.
 
 # Venting and Air Traps: Designing the Escape Path Before the First Short Shot

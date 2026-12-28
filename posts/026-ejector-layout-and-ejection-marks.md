@@ -1,4 +1,4 @@
-date: 2026-12-18
+date: 2026-12-28
 description: How ejector layout decides where a part leaves the core, why ejector marks land on visible faces, and the four checks that belong on the drawing before the cavity is cut.
 
 # Ejector Layout and Ejection Marks: Designing a Part Out of the Tool

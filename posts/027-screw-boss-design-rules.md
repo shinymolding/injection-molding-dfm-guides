@@ -1,4 +1,4 @@
-date: 2026-12-21
+date: 2026-12-29
 description: Boss diameter, wall thickness, thread engagement and gusset geometry for plastic screw bosses — and how to stop the sink mark appearing on the opposite face.
 
 # Screw Boss Design: Diameter, Depth and the Sink Mark Behind It

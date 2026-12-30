@@ -1,4 +1,4 @@
-date: 2026-12-22
+date: 2026-12-30
 description: Where heat enters and leaves a die, why soldering, cold shuts and die cracks are thermal symptoms, and how spray and cycle time move the balance.
 
 # Die Casting Thermal Balance: Where the Heat Actually Goes

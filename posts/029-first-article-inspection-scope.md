@@ -1,4 +1,4 @@
-date: 2026-12-23
+date: 2026-12-31
 description: How to pick the dimensions that belong on a first article report, which method fits each feature, and the gaps that turn a passing FAI into a production problem.
 
 # First Article Inspection: What to Measure and What the Report Should Prove

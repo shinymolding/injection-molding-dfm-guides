@@ -1,4 +1,4 @@
-date: 2026-12-24
+date: 2027-01-01
 description: Why molds fail between runs, the maintenance tiers worth scheduling, what to check at each, and the records that predict a tool failure before it stops the line.
 
 # Mold Maintenance: The Cost of Skipping a Wash
